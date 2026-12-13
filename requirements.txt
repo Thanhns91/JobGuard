@@ -1,3 +1,7 @@
--r Real-Fake-Job-Detection-main/requirements.txt
 streamlit==1.68.0
 fastapi==0.168.0
+numpy
+pandas
+scipy
+scikit-learn==1.6.1
+joblib
