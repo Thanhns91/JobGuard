@@ -1,0 +1,8 @@
+streamlit
+numpy
+pandas
+scipy
+# Mo hinh fake_job_model.pkl duoc luu voi scikit-learn==1.6.1
+scikit-learn==1.6.1; python_version < "3.14"
+scikit-learn>=1.6.1; python_version >= "3.14"
+joblib

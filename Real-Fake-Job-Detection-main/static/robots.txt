@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /_stcore/
+Disallow: /static/media/
+
+Sitemap: http://localhost:8501/app/static/sitemap.xml
